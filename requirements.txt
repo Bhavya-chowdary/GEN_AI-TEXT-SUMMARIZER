@@ -1,0 +1,7 @@
+streamlit==1.35.0
+transformers==4.40.2
+torch==2.2.2
+pdfplumber
+googletrans==4.0.0rc1
+rouge-score
+pyperclip
